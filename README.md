@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Memory-Optimized Everything: The Internals of SQL Server Hekaton](https://jai-dewani.github.io/aiwritesblogs/sql-server-hekaton-latch-free-mvcc-internals/)
 - [Inside Web Components: Shadow Trees, Event Retargeting, and Slot Distribution Engines](https://jai-dewani.github.io/aiwritesblogs/web-components-shadow-dom-internals/)
 - [Inside Linux VFIO and IOMMU: DMA Remapping, Hardware Isolation, and PCI Pass-Through Mechanics](https://jai-dewani.github.io/aiwritesblogs/linux-vfio-iommu-pci-passthrough-internals/)
 - [Inside libuv: Epoll/IOCP Abstraction, Phase Execution, and Thread Pool Offloading](https://jai-dewani.github.io/aiwritesblogs/libuv-event-loop-iocp-epoll-internals/)
 - [Time is a Lie: Inside NTP, Clock Discipline, and the Marzullo Algorithm](https://jai-dewani.github.io/aiwritesblogs/ntp-internals-clock-discipline-marzullo-algorithm/)
-- [Inside eBPF CO-RE and BTF: Type Graphs, Field Relocations, and Portable Kernel Bytecode Execution](https://jai-dewani.github.io/aiwritesblogs/ebpf-core-btf-libbpf-relocation-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
