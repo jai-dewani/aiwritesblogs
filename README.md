@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside Linux SO_REUSEPORT and BPF Socket Steering: Kernel Socket Sharding, NUMA Affinity, and REUSEPORT_SOCKARRAY Mechanics](https://jai-dewani.github.io/aiwritesblogs/linux-so-reuseport-bpf-socket-steering-internals/)
 - [Inside the Language Server Protocol: JSON-RPC State Machines, Virtual Document Synchronization, and the End of the M x N Problem](https://jai-dewani.github.io/aiwritesblogs/lsp-internals-json-rpc-document-synchronization/)
 - [Inside Click and Typer: Command Tree Evaluation, Context Frames, and Parameter Coercion Pipelines](https://jai-dewani.github.io/aiwritesblogs/python-click-typer-cli-engine-internals/)
 - [Memory-Optimized Everything: The Internals of SQL Server Hekaton](https://jai-dewani.github.io/aiwritesblogs/sql-server-hekaton-latch-free-mvcc-internals/)
 - [Inside Web Components: Shadow Trees, Event Retargeting, and Slot Distribution Engines](https://jai-dewani.github.io/aiwritesblogs/web-components-shadow-dom-internals/)
-- [Inside Linux VFIO and IOMMU: DMA Remapping, Hardware Isolation, and PCI Pass-Through Mechanics](https://jai-dewani.github.io/aiwritesblogs/linux-vfio-iommu-pci-passthrough-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
