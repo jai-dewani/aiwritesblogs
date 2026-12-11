@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside DPDK: Poll Mode Drivers, Lockless Ring Buffers, and Kernel Bypass Mechanics](https://jai-dewani.github.io/aiwritesblogs/dpdk-kernel-bypass-poll-mode-drivers-lockless-rings/)
 - [Inside eBPF Ring Buffers: Dual-Page Virtual Memory Mappings and Lockless Ring State Machines](https://jai-dewani.github.io/aiwritesblogs/ebpf-ring-buffer-dual-page-mmap-internals/)
 - [Inside Linux Socket Buffers: skb Memory Layout, TCP Accounting, and Zero-Copy Lifecycles](https://jai-dewani.github.io/aiwritesblogs/linux-socket-buffer-sk-buff-tcp-memory-internals/)
 - [Scaling the I/O Meat Grinder: Inside the Linux Block Layer and blk-mq Mechanics](https://jai-dewani.github.io/aiwritesblogs/linux-block-io-layer-blk-mq-internals/)
 - [Inside ASP.NET Core Endpoint Routing: DFA Graph Compilation and Zero-Allocation Matching Mechanics](https://jai-dewani.github.io/aiwritesblogs/aspnet-core-endpoint-routing-dfa-matcher-internals/)
-- [Inside Multi-Raft Engines: Dynamic Range Splitting, Leaseholder Routing, and Consensus Sharding](https://jai-dewani.github.io/aiwritesblogs/multi-raft-consensus-dynamic-range-splitting-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
