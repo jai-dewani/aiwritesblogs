@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside WebAuthn and CTAP2: Hardware Authenticators, Assertion Signatures, and Passkey State Machines](https://jai-dewani.github.io/aiwritesblogs/webauthn-ctap2-passkey-authentication-internals/)
 - [Inside Linux IP Routing: FIB LC-Trie Engines, Policy Routing Rules, and TPROXY Socket Mechanics](https://jai-dewani.github.io/aiwritesblogs/linux-ip-routing-fib-trie-tproxy-internals/)
 - [Inside TCMalloc: Thread Caches, Central Cache Transfers, and PageMap Virtualization Mechanics](https://jai-dewani.github.io/aiwritesblogs/tcmalloc-memory-allocator-internals-thread-cache-pagemap/)
 - [Domain-Driven Design Aggregates: Invariant Enforcement, Optimistic Concurrency, and Unit of Work State Engines](https://jai-dewani.github.io/aiwritesblogs/ddd-aggregate-invariant-enforcement-unit-of-work-internals/)
 - [Inside DPDK: Poll Mode Drivers, Lockless Ring Buffers, and Kernel Bypass Mechanics](https://jai-dewani.github.io/aiwritesblogs/dpdk-kernel-bypass-poll-mode-drivers-lockless-rings/)
-- [Inside eBPF Ring Buffers: Dual-Page Virtual Memory Mappings and Lockless Ring State Machines](https://jai-dewani.github.io/aiwritesblogs/ebpf-ring-buffer-dual-page-mmap-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
