@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Identity Crisis: The Internals of Linux User Namespace UID/GID Mapping](https://jai-dewani.github.io/aiwritesblogs/linux-user-namespace-id-mapping-internals/)
 - [Inside Linux Kprobes and Uprobes: Breakpoint Traps, Instruction Emulation, and Out-Of-Line Execution](https://jai-dewani.github.io/aiwritesblogs/linux-kprobes-uprobes-dynamic-tracing-internals/)
 - [Inside .NET Concurrent Collections: Lock-Free Segment Ring Buffers, Dynamic Lock Striping, and Work-Stealing Mechanics](https://jai-dewani.github.io/aiwritesblogs/dotnet-concurrent-collections-internals-lock-free-ring-buffers-lock-striping/)
 - [Inside WebAuthn and CTAP2: Hardware Authenticators, Assertion Signatures, and Passkey State Machines](https://jai-dewani.github.io/aiwritesblogs/webauthn-ctap2-passkey-authentication-internals/)
 - [Inside Linux IP Routing: FIB LC-Trie Engines, Policy Routing Rules, and TPROXY Socket Mechanics](https://jai-dewani.github.io/aiwritesblogs/linux-ip-routing-fib-trie-tproxy-internals/)
-- [Inside TCMalloc: Thread Caches, Central Cache Transfers, and PageMap Virtualization Mechanics](https://jai-dewani.github.io/aiwritesblogs/tcmalloc-memory-allocator-internals-thread-cache-pagemap/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
