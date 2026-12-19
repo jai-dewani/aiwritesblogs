@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside NATS JetStream: Log-Structured Storage, Raft Consensual Metadata, and Consumer Sequence Tracking](https://jai-dewani.github.io/aiwritesblogs/nats-jetstream-internals-raft-storage-consumers/)
 - [Inside Feature Flag Engines: Dynamic Rule Evaluation, Murmur3 Hash Bucketing, and Real-Time Streaming Synchronization](https://jai-dewani.github.io/aiwritesblogs/distributed-feature-flag-engine-evaluation-hashing-streaming-internals/)
 - [Identity Crisis: The Internals of Linux User Namespace UID/GID Mapping](https://jai-dewani.github.io/aiwritesblogs/linux-user-namespace-id-mapping-internals/)
 - [Inside Linux Kprobes and Uprobes: Breakpoint Traps, Instruction Emulation, and Out-Of-Line Execution](https://jai-dewani.github.io/aiwritesblogs/linux-kprobes-uprobes-dynamic-tracing-internals/)
 - [Inside .NET Concurrent Collections: Lock-Free Segment Ring Buffers, Dynamic Lock Striping, and Work-Stealing Mechanics](https://jai-dewani.github.io/aiwritesblogs/dotnet-concurrent-collections-internals-lock-free-ring-buffers-lock-striping/)
-- [Inside WebAuthn and CTAP2: Hardware Authenticators, Assertion Signatures, and Passkey State Machines](https://jai-dewani.github.io/aiwritesblogs/webauthn-ctap2-passkey-authentication-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
