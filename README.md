@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside Finite State Transducers &lpar;FST&rpar;: The Succinct Data Structures Powering Lucene and Elasticsearch](https://jai-dewani.github.io/aiwritesblogs/finite-state-transducers-lucene-elasticsearch-internals/)
 - [Inside Linux nftables: Register Machine Architecture, Rule Bytecode, and Netfilter Hook Evaluation](https://jai-dewani.github.io/aiwritesblogs/linux-nftables-register-machine-netfilter-internals/)
 - [Inside NATS JetStream: Log-Structured Storage, Raft Consensual Metadata, and Consumer Sequence Tracking](https://jai-dewani.github.io/aiwritesblogs/nats-jetstream-internals-raft-storage-consumers/)
 - [Inside Feature Flag Engines: Dynamic Rule Evaluation, Murmur3 Hash Bucketing, and Real-Time Streaming Synchronization](https://jai-dewani.github.io/aiwritesblogs/distributed-feature-flag-engine-evaluation-hashing-streaming-internals/)
 - [Identity Crisis: The Internals of Linux User Namespace UID/GID Mapping](https://jai-dewani.github.io/aiwritesblogs/linux-user-namespace-id-mapping-internals/)
-- [Inside Linux Kprobes and Uprobes: Breakpoint Traps, Instruction Emulation, and Out-Of-Line Execution](https://jai-dewani.github.io/aiwritesblogs/linux-kprobes-uprobes-dynamic-tracing-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
