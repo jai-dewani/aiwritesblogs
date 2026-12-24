@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside Distributed Trace Assembly: Out-of-Order Span Stitching, Clock Skew Correction, and Bounded Memory Trace Engines](https://jai-dewani.github.io/aiwritesblogs/distributed-trace-assembly-clock-skew-correction-internals/)
 - [Inside Service Mesh Sidecars: Mutating Webhooks, iptables Hijacking, and Transparent Proxying Mechanics](https://jai-dewani.github.io/aiwritesblogs/k8s-sidecar-injection-iptables-hijacking-internals/)
 - [Mutual TLS &lpar;mTLS&rpar; Architecture: X.509 Chain Verification, OCSP Stapling, and Session Resumption Mechanics](https://jai-dewani.github.io/aiwritesblogs/mtls-x509-chain-verification-ocsp-stapling-internals/)
 - [Inside Finite State Transducers &lpar;FST&rpar;: The Succinct Data Structures Powering Lucene and Elasticsearch](https://jai-dewani.github.io/aiwritesblogs/finite-state-transducers-lucene-elasticsearch-internals/)
 - [Inside Linux nftables: Register Machine Architecture, Rule Bytecode, and Netfilter Hook Evaluation](https://jai-dewani.github.io/aiwritesblogs/linux-nftables-register-machine-netfilter-internals/)
-- [Inside NATS JetStream: Log-Structured Storage, Raft Consensual Metadata, and Consumer Sequence Tracking](https://jai-dewani.github.io/aiwritesblogs/nats-jetstream-internals-raft-storage-consumers/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
