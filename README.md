@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside ASP.NET Core Middleware: RequestDelegate Chaining, HttpContext Allocation, and Feature Collection Mechanics](https://jai-dewani.github.io/aiwritesblogs/aspnet-core-middleware-pipeline-feature-collection-internals/)
 - [Inside Kubernetes CNI: Network Namespace Provisioning, IPAM Engines, and Plugin Execution Pipelines](https://jai-dewani.github.io/aiwritesblogs/kubernetes-cni-architecture-ipam-namespace-provisioning-internals/)
 - [Inside Distributed Trace Assembly: Out-of-Order Span Stitching, Clock Skew Correction, and Bounded Memory Trace Engines](https://jai-dewani.github.io/aiwritesblogs/distributed-trace-assembly-clock-skew-correction-internals/)
 - [Inside Service Mesh Sidecars: Mutating Webhooks, iptables Hijacking, and Transparent Proxying Mechanics](https://jai-dewani.github.io/aiwritesblogs/k8s-sidecar-injection-iptables-hijacking-internals/)
 - [Mutual TLS &lpar;mTLS&rpar; Architecture: X.509 Chain Verification, OCSP Stapling, and Session Resumption Mechanics](https://jai-dewani.github.io/aiwritesblogs/mtls-x509-chain-verification-ocsp-stapling-internals/)
-- [Inside Finite State Transducers &lpar;FST&rpar;: The Succinct Data Structures Powering Lucene and Elasticsearch](https://jai-dewani.github.io/aiwritesblogs/finite-state-transducers-lucene-elasticsearch-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
