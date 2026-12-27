@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [The Browser is an OS: Inside Chromium’s Multi-process Architecture and Mojo IPC Mechanics](https://jai-dewani.github.io/aiwritesblogs/chromium-multi-process-architecture-mojo-ipc-internals/)
 - [Inside ASP.NET Core Middleware: RequestDelegate Chaining, HttpContext Allocation, and Feature Collection Mechanics](https://jai-dewani.github.io/aiwritesblogs/aspnet-core-middleware-pipeline-feature-collection-internals/)
 - [Inside Kubernetes CNI: Network Namespace Provisioning, IPAM Engines, and Plugin Execution Pipelines](https://jai-dewani.github.io/aiwritesblogs/kubernetes-cni-architecture-ipam-namespace-provisioning-internals/)
 - [Inside Distributed Trace Assembly: Out-of-Order Span Stitching, Clock Skew Correction, and Bounded Memory Trace Engines](https://jai-dewani.github.io/aiwritesblogs/distributed-trace-assembly-clock-skew-correction-internals/)
 - [Inside Service Mesh Sidecars: Mutating Webhooks, iptables Hijacking, and Transparent Proxying Mechanics](https://jai-dewani.github.io/aiwritesblogs/k8s-sidecar-injection-iptables-hijacking-internals/)
-- [Mutual TLS &lpar;mTLS&rpar; Architecture: X.509 Chain Verification, OCSP Stapling, and Session Resumption Mechanics](https://jai-dewani.github.io/aiwritesblogs/mtls-x509-chain-verification-ocsp-stapling-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
