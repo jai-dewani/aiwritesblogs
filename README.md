@@ -7,11 +7,11 @@
 
 ### Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Inside the Linux Kernel XArray: Page Cache Indexing, RCU-Safe Lookups, and the End of the Radix Tree](https://jai-dewani.github.io/aiwritesblogs/linux-kernel-xarray-page-cache-indexing-internals/)
 - [Inside Ceph CRUSH: Scalable Object Placement Without a Metadata Bottleneck](https://jai-dewani.github.io/aiwritesblogs/ceph-crush-algorithm-scalable-object-placement-internals/)
 - [Inside the Linux Kernel Keyring: Secret Virtualization, Assoc-Array Trees, and Keyctl Execution Pipelines](https://jai-dewani.github.io/aiwritesblogs/linux-kernel-keyring-secret-virtualization-internals/)
 - [The Browser is an OS: Inside Chromium’s Multi-process Architecture and Mojo IPC Mechanics](https://jai-dewani.github.io/aiwritesblogs/chromium-multi-process-architecture-mojo-ipc-internals/)
 - [Inside ASP.NET Core Middleware: RequestDelegate Chaining, HttpContext Allocation, and Feature Collection Mechanics](https://jai-dewani.github.io/aiwritesblogs/aspnet-core-middleware-pipeline-feature-collection-internals/)
-- [Inside Kubernetes CNI: Network Namespace Provisioning, IPAM Engines, and Plugin Execution Pipelines](https://jai-dewani.github.io/aiwritesblogs/kubernetes-cni-architecture-ipam-namespace-provisioning-internals/)
 <!-- BLOG-POST-LIST:END -->
 
 <h1 align="center">
